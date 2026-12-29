@@ -55,7 +55,7 @@
     exec --no-startup-id xset s off
     exec --no-startup-id xset -dpms
     exec --no-startup-id xset s noblank
-    exec --no-startup-id /opt/Synergy/synergy
+    exec --no-startup-id /opt/Synergy/synergy-service
 # }}}
 
 # vim: fdm=marker nowrap
